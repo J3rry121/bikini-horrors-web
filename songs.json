@@ -1,0 +1,892 @@
+[
+ {
+  "id": "Chromosome",
+  "name": "chromosome",
+  "bpm": 160,
+  "icon": "nothing",
+  "color": "#FFFFFF",
+  "charts": [
+   "hard"
+  ],
+  "audio": [
+   "Inst.ogg",
+   "Voices.ogg"
+  ]
+ },
+ {
+  "id": "Fertility",
+  "name": "Fertility",
+  "bpm": 120,
+  "icon": "nothing",
+  "color": "#FFFFFF",
+  "charts": [
+   "hard"
+  ],
+  "audio": [
+   "Inst.ogg",
+   "Voices.ogg"
+  ]
+ },
+ {
+  "id": "Powerscaling",
+  "name": "Powerscaling",
+  "bpm": 185,
+  "icon": "nothing",
+  "color": "#FFFFFF",
+  "charts": [
+   "hard"
+  ],
+  "audio": [
+   "Inst.ogg",
+   "Voices.ogg"
+  ]
+ },
+ {
+  "id": "THOSE WHO KNOW",
+  "name": "THOSE WHO KNOW",
+  "bpm": 130,
+  "icon": "nothing",
+  "color": "#FFFFFF",
+  "charts": [
+   "hard"
+  ],
+  "audio": [
+   "Inst.ogg",
+   "voices.ogg"
+  ]
+ },
+ {
+  "id": "abuela",
+  "name": "abuela",
+  "bpm": 170,
+  "icon": "nothing",
+  "color": "#FFFFFF",
+  "charts": [
+   "hard"
+  ],
+  "audio": [
+   "Inst.ogg",
+   "Voices.ogg"
+  ]
+ },
+ {
+  "id": "aloha-aloha",
+  "name": "aloha-aloha",
+  "bpm": 191,
+  "icon": "nothing",
+  "color": "#FFFFFF",
+  "charts": [
+   "hard"
+  ],
+  "audio": [
+   "Inst.ogg",
+   "Voices.ogg"
+  ]
+ },
+ {
+  "id": "ayuda-por-favor",
+  "name": "AYUDA POR FAVOR",
+  "bpm": 180,
+  "icon": "nothing",
+  "color": "#941653",
+  "charts": [
+   "hard"
+  ],
+  "audio": [
+   "Inst.ogg",
+   "Voices.ogg"
+  ]
+ },
+ {
+  "id": "barnacles",
+  "name": "barnacles",
+  "bpm": 197,
+  "icon": "nothing",
+  "color": "#FFFFFF",
+  "charts": [
+   "hard"
+  ],
+  "audio": [
+   "Inst.ogg",
+   "Voices.ogg"
+  ]
+ },
+ {
+  "id": "bibibi-jibabi-ku",
+  "name": "bibibi jibabi ku",
+  "bpm": 166,
+  "icon": "nothing",
+  "color": "#FFFFFF",
+  "charts": [
+   "hard"
+  ],
+  "audio": [
+   "Inst.ogg"
+  ]
+ },
+ {
+  "id": "bubbletwister",
+  "name": "BubbleTwister",
+  "bpm": 174,
+  "icon": "nothing",
+  "color": "#FFFFFF",
+  "charts": [
+   "hard"
+  ],
+  "audio": [
+   "Inst.ogg",
+   "Voices.ogg"
+  ]
+ },
+ {
+  "id": "carmaland",
+  "name": "CARMALAND",
+  "bpm": 90,
+  "icon": "nothing",
+  "color": "#FFFFFF",
+  "charts": [
+   "hard"
+  ],
+  "audio": [
+   "Inst.ogg",
+   "Voices.ogg"
+  ]
+ },
+ {
+  "id": "carmaland-retake",
+  "name": "Carmaland",
+  "bpm": 117,
+  "icon": "Nothing",
+  "color": "#FFFFFF",
+  "charts": [
+   "hard"
+  ],
+  "audio": [
+   "Inst.ogg",
+   "VoicesCarmen.ogg",
+   "VoicesStacks.ogg"
+  ]
+ },
+ {
+  "id": "catch-and-fish",
+  "name": "Catch and Fish",
+  "bpm": 138,
+  "icon": "nothing",
+  "color": "#FFFFFF",
+  "charts": [
+   "hard"
+  ],
+  "audio": [
+   "Inst.ogg",
+   "Voices.ogg"
+  ]
+ },
+ {
+  "id": "corre-corre-que-te-pillo",
+  "name": "Corre corre que te pillo",
+  "bpm": 184,
+  "icon": "nothing",
+  "color": "#FF0000",
+  "charts": [
+   "hard"
+  ],
+  "audio": [
+   "Inst.ogg",
+   "Voices.ogg"
+  ]
+ },
+ {
+  "id": "cucarachabob",
+  "name": "cucarachabob",
+  "bpm": 130,
+  "icon": "nothing",
+  "color": "#FFFFFF",
+  "charts": [
+   "hard"
+  ],
+  "audio": [
+   "Inst.ogg",
+   "Voices.ogg"
+  ]
+ },
+ {
+  "id": "daddatel",
+  "name": "Daddatel",
+  "bpm": 110,
+  "icon": "nothing",
+  "color": "#B603FF",
+  "charts": [
+   "dside"
+  ],
+  "audio": [
+   "Inst.ogg",
+   "Voices.ogg",
+   "Voicesgambling.ogg"
+  ]
+ },
+ {
+  "id": "f-is-for-fevil",
+  "name": "F is for Fevil",
+  "bpm": 134,
+  "icon": "nothing",
+  "color": "#FFFFFF",
+  "charts": [
+   "hard"
+  ],
+  "audio": [
+   "Inst.ogg",
+   "Voices.ogg"
+  ]
+ },
+ {
+  "id": "finister-finds",
+  "name": "Finister Finds",
+  "bpm": 128,
+  "icon": "Nothing",
+  "color": "#000000",
+  "charts": [
+   "hard"
+  ],
+  "audio": [
+   "Inst.ogg",
+   "Voices.ogg"
+  ]
+ },
+ {
+  "id": "flintstone",
+  "name": "Flintstone",
+  "bpm": 200,
+  "icon": "Nothing",
+  "color": "#FFFFFF",
+  "charts": [
+   "hard"
+  ],
+  "audio": [
+   "Inst.ogg",
+   "Voices.ogg",
+   "Voicesbeep.ogg"
+  ]
+ },
+ {
+  "id": "for-you-someday",
+  "name": "for-you-someday",
+  "bpm": 195,
+  "icon": "nothing",
+  "color": "#FFFFFF",
+  "charts": [
+   "hard"
+  ],
+  "audio": [
+   "Inst.ogg",
+   "Voices.ogg"
+  ]
+ },
+ {
+  "id": "fortnite4",
+  "name": "Fortnite4",
+  "bpm": 190,
+  "icon": "nothing",
+  "color": "#000000",
+  "charts": [
+   "normal"
+  ],
+  "audio": [
+   "Inst.ogg",
+   "Voices.ogg"
+  ]
+ },
+ {
+  "id": "go-to-eat",
+  "name": "Go to eat",
+  "bpm": 150,
+  "icon": "nothing",
+  "color": "#FFFFFF",
+  "charts": [
+   "hard"
+  ],
+  "audio": [
+   "Inst.ogg",
+   "Voices.ogg"
+  ]
+ },
+ {
+  "id": "guater-game",
+  "name": "GUATER GAME",
+  "bpm": 59,
+  "icon": "nothing",
+  "color": "#FFFFFF",
+  "charts": [
+   "hard"
+  ],
+  "audio": [
+   "Inst.ogg",
+   "Voiceover.ogg",
+   "Voices.ogg"
+  ]
+ },
+ {
+  "id": "guater-game-lefa-mix",
+  "name": "guater-game-lefa-mix",
+  "bpm": 165,
+  "icon": "nothing",
+  "color": "#000000",
+  "charts": [
+   "hard"
+  ],
+  "audio": [
+   "Inst.ogg",
+   "Voices.ogg"
+  ]
+ },
+ {
+  "id": "i-am-back",
+  "name": "i-am-back",
+  "bpm": 140,
+  "icon": "nothing",
+  "color": "#9271FD",
+  "charts": [
+   "hard"
+  ],
+  "audio": [
+   "Inst.ogg",
+   "Voices.ogg"
+  ]
+ },
+ {
+  "id": "infinete",
+  "name": "Infinete",
+  "bpm": 155,
+  "icon": "nothing",
+  "color": "#FFFFFF",
+  "charts": [
+   "hard"
+  ],
+  "audio": [
+   "Inst.ogg",
+   "Voices.ogg"
+  ]
+ },
+ {
+  "id": "infinete-es-mix",
+  "name": "Infinete-es-mix",
+  "bpm": 143,
+  "icon": "nothing",
+  "color": "#FFFFFF",
+  "charts": [
+   "hard"
+  ],
+  "audio": [
+   "Inst.ogg",
+   "Voices.ogg"
+  ]
+ },
+ {
+  "id": "kaka",
+  "name": "kaka",
+  "bpm": 148,
+  "icon": "nothing",
+  "color": "#FFFFFF",
+  "charts": [
+   "hard"
+  ],
+  "audio": [
+   "Inst.ogg",
+   "Voices.ogg"
+  ]
+ },
+ {
+  "id": "kekkan-draiton",
+  "name": "Kekkan Draiton",
+  "bpm": 190,
+  "icon": "nothing",
+  "color": "#FFFFFF",
+  "charts": [
+   "normal"
+  ],
+  "audio": [
+   "Voices.ogg",
+   "inst.ogg"
+  ]
+ },
+ {
+  "id": "la-odisea-de-cobalea",
+  "name": "la-odisea-de-cobalea",
+  "bpm": 134,
+  "icon": "nothing",
+  "color": "#FFFFFF",
+  "charts": [
+   "hard"
+  ],
+  "audio": [
+   "Inst.ogg",
+   "Voices.ogg"
+  ]
+ },
+ {
+  "id": "la-playa",
+  "name": "La Playa",
+  "bpm": 175,
+  "icon": "nothing",
+  "color": "#FFFFFF",
+  "charts": [
+   "hard"
+  ],
+  "audio": [
+   "Inst.ogg",
+   "Voices.ogg"
+  ]
+ },
+ {
+  "id": "made-in-china",
+  "name": "made in china",
+  "bpm": 106,
+  "icon": "nothing",
+  "color": "#FFFFFF",
+  "charts": [
+   "hard"
+  ],
+  "audio": [
+   "Inst.ogg",
+   "VoicesExpress.ogg",
+   "VoicesTemubob.ogg"
+  ]
+ },
+ {
+  "id": "mega-mortal-madness",
+  "name": "MEGA MORTAL MADNESS",
+  "bpm": 126,
+  "icon": "nothing",
+  "color": "#FFFFFF",
+  "charts": [
+   "hard"
+  ],
+  "audio": [
+   "Inst.ogg",
+   "Voices.ogg"
+  ]
+ },
+ {
+  "id": "miles-de-likes",
+  "name": "Miles de Likes",
+  "bpm": 210,
+  "icon": "nothing",
+  "color": "#FFFFFF",
+  "charts": [
+   "hard"
+  ],
+  "audio": [
+   "Inst.ogg",
+   "Voices.ogg"
+  ]
+ },
+ {
+  "id": "no-phone-zone",
+  "name": "No Phone Zone",
+  "bpm": 100,
+  "icon": "nothing",
+  "color": "#FFFFFF",
+  "charts": [
+   "hard"
+  ],
+  "audio": [
+   "Inst.ogg",
+   "Voices.ogg"
+  ]
+ },
+ {
+  "id": "online.bob",
+  "name": "online.bob",
+  "bpm": 170,
+  "icon": "nothing",
+  "color": "#000000",
+  "charts": [
+   "hard"
+  ],
+  "audio": [
+   "Inst.ogg",
+   "Voices.ogg"
+  ]
+ },
+ {
+  "id": "paracetamol",
+  "name": "paracetamol",
+  "bpm": 146,
+  "icon": "nothing",
+  "color": "#FFFFFF",
+  "charts": [
+   "hard"
+  ],
+  "audio": [
+   "Inst.ogg",
+   "Voices.ogg"
+  ]
+ },
+ {
+  "id": "perdizone",
+  "name": "Perdizone",
+  "bpm": 200,
+  "icon": "nothing",
+  "color": "#000000",
+  "charts": [
+   "hard"
+  ],
+  "audio": [
+   "Inst.ogg",
+   "Voices-Mario.ogg",
+   "Voices-Satan.ogg"
+  ]
+ },
+ {
+  "id": "pneumonoultramicroscopicsilicovolcanoconiosis",
+  "name": "pneumonoultramicroscopicsilicovolcanoconiosis",
+  "bpm": 128,
+  "icon": "nothing",
+  "color": "#FFFFFF",
+  "charts": [
+   "hard"
+  ],
+  "audio": [
+   "Inst.ogg",
+   "Voices.ogg"
+  ]
+ },
+ {
+  "id": "pool-parti",
+  "name": "POOL PARTI",
+  "bpm": 108,
+  "icon": "nothing",
+  "color": "#FFFFFF",
+  "charts": [
+   "hard"
+  ],
+  "audio": [
+   "Inst.ogg",
+   "Voices.ogg"
+  ]
+ },
+ {
+  "id": "pop-a-corn",
+  "name": "pop-a-corn",
+  "bpm": 107,
+  "icon": "nothing",
+  "color": "#FFFFFF",
+  "charts": [
+   "hard"
+  ],
+  "audio": [
+   "Inst.ogg",
+   "Voices.ogg"
+  ]
+ },
+ {
+  "id": "realbobb",
+  "name": "realbobb",
+  "bpm": 145,
+  "icon": "Nothing",
+  "color": "#FFFFFF",
+  "charts": [
+   "real"
+  ],
+  "audio": [
+   "Inst.ogg",
+   "Voices.ogg"
+  ]
+ },
+ {
+  "id": "redkiller",
+  "name": "redkiller",
+  "bpm": 140,
+  "icon": "nothing",
+  "color": "#FFFFFF",
+  "charts": [
+   "hard"
+  ],
+  "audio": [
+   "Inst.ogg",
+   "Voices.ogg"
+  ]
+ },
+ {
+  "id": "rempalago",
+  "name": "rempalago",
+  "bpm": 185,
+  "icon": "nothing",
+  "color": "#FFFFFF",
+  "charts": [
+   "hard"
+  ],
+  "audio": [
+   "Inst.ogg",
+   "Voices.ogg"
+  ]
+ },
+ {
+  "id": "rent-due",
+  "name": "rent-due",
+  "bpm": 159,
+  "icon": "nothing",
+  "color": "#FFFFFF",
+  "charts": [
+   "hard"
+  ],
+  "audio": [
+   "Inst.ogg",
+   "Voices.ogg"
+  ]
+ },
+ {
+  "id": "rumbeling",
+  "name": "rumbeling",
+  "bpm": 204,
+  "icon": "nothing",
+  "color": "#FC96D5",
+  "charts": [
+   "hard"
+  ],
+  "audio": [
+   "Inst.ogg",
+   "Voices-Pakma.ogg",
+   "Voices-Tricky.ogg"
+  ]
+ },
+ {
+  "id": "so-retro",
+  "name": "so-retro",
+  "bpm": 152,
+  "icon": "nothing",
+  "color": "#FFFFFF",
+  "charts": [
+   "hard"
+  ],
+  "audio": [
+   "Inst.ogg",
+   "Voices.ogg"
+  ]
+ },
+ {
+  "id": "sorry-missclick",
+  "name": "sorry-missclick",
+  "bpm": 174,
+  "icon": "nothing",
+  "color": "#FFFFFF",
+  "charts": [
+   "hard"
+  ],
+  "audio": [
+   "Inst.ogg",
+   "Voices.ogg"
+  ]
+ },
+ {
+  "id": "spongefunkin",
+  "name": "spongefunkin",
+  "bpm": 123,
+  "icon": "nothing",
+  "color": "#FFFFFF",
+  "charts": [
+   "hard"
+  ],
+  "audio": [
+   "Inst.ogg",
+   "Voices.ogg"
+  ]
+ },
+ {
+  "id": "spotting",
+  "name": "spotting",
+  "bpm": 164,
+  "icon": "nothing",
+  "color": "#FFFFFF",
+  "charts": [
+   "hard"
+  ],
+  "audio": [
+   "Inst.ogg",
+   "VoicesCastle.ogg",
+   "VoicesPollo.ogg",
+   "VoicesSpongebrine.ogg"
+  ]
+ },
+ {
+  "id": "steamunlocked",
+  "name": "SteamUnlocked",
+  "bpm": 145,
+  "icon": "Nothing",
+  "color": "#FFFFFF",
+  "charts": [
+   "hard"
+  ],
+  "audio": [
+   "Inst.ogg",
+   "Voices.ogg"
+  ]
+ },
+ {
+  "id": "sunderwater",
+  "name": "Sunderwater",
+  "bpm": 113,
+  "icon": "nothing",
+  "color": "#FFFFFF",
+  "charts": [
+   "hard"
+  ],
+  "audio": [
+   "Inst.ogg",
+   "Voices.ogg"
+  ]
+ },
+ {
+  "id": "those-two-know",
+  "name": "Those 2 Know",
+  "bpm": 189,
+  "icon": "nothing",
+  "color": "#FFFFFF",
+  "charts": [
+   "hard"
+  ],
+  "audio": [
+   "Inst.ogg",
+   "Voices.ogg"
+  ]
+ },
+ {
+  "id": "trick-or-trouble",
+  "name": "trick-or-trouble",
+  "bpm": 148,
+  "icon": "nothing",
+  "color": "#000000",
+  "charts": [
+   "hard"
+  ],
+  "audio": [
+   "Inst.ogg",
+   "Voices.ogg"
+  ]
+ },
+ {
+  "id": "trigal",
+  "name": "El trigal",
+  "bpm": 100,
+  "icon": "nothing",
+  "color": "#FFFFFF",
+  "charts": [
+   "hard"
+  ],
+  "audio": [
+   "Inst.ogg",
+   "Voices.ogg"
+  ]
+ },
+ {
+  "id": "try-and-trong",
+  "name": "Try and Trong",
+  "bpm": 123,
+  "icon": "nothing",
+  "color": "#FFFFFF",
+  "charts": [
+   "hard"
+  ],
+  "audio": [
+   "Inst.ogg",
+   "Voices.ogg"
+  ]
+ },
+ {
+  "id": "tu-puta-madre",
+  "name": "tu-puta-madre",
+  "bpm": 185,
+  "icon": "nothing",
+  "color": "#000000",
+  "charts": [
+   "hard"
+  ],
+  "audio": [
+   "Inst.ogg",
+   "Voices.ogg"
+  ]
+ },
+ {
+  "id": "unheard",
+  "name": "unheard",
+  "bpm": 171,
+  "icon": "nothing",
+  "color": "#FFFFFF",
+  "charts": [
+   "hard"
+  ],
+  "audio": [
+   "Inst.ogg",
+   "Voices.ogg"
+  ]
+ },
+ {
+  "id": "ups-me-caigo",
+  "name": "ups me caigo",
+  "bpm": 164,
+  "icon": "nothing",
+  "color": "#DC8A00",
+  "charts": [
+   "hard"
+  ],
+  "audio": [
+   "Inst.ogg",
+   "Voices-doll.ogg",
+   "Voices-sakurai.ogg"
+  ]
+ },
+ {
+  "id": "vash-a-morir",
+  "name": "vash-a-morir",
+  "bpm": 179,
+  "icon": "nothing",
+  "color": "#9271FD",
+  "charts": [
+   "hard"
+  ],
+  "audio": [
+   "Inst.ogg",
+   "Voices.ogg"
+  ]
+ },
+ {
+  "id": "who",
+  "name": "who",
+  "bpm": 162,
+  "icon": "nothing",
+  "color": "#000000",
+  "charts": [
+   "hard"
+  ],
+  "audio": [
+   "Inst.ogg",
+   "Voices.ogg"
+  ]
+ },
+ {
+  "id": "wordle",
+  "name": "Wordle",
+  "bpm": 127,
+  "icon": "nothing",
+  "color": "#FFFFFF",
+  "charts": [
+   "hard"
+  ],
+  "audio": [
+   "Inst.ogg",
+   "Voices.ogg"
+  ]
+ },
+ {
+  "id": "wordle_lefa",
+  "name": "Wordle Lefa MIX",
+  "bpm": 127,
+  "icon": "nothing",
+  "color": "#FFFFFF",
+  "charts": [
+   "hard"
+  ],
+  "audio": [
+   "Inst.ogg"
+  ]
+ }
+]
